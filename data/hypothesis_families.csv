@@ -1,0 +1,48 @@
+family_id,hypothesis,config,metric,members,m,correction,endpoint_class
+H1-M01_BASE10-shift_tons,H1,M01_BASE10,shift_tons,B5_vs_B1;B5_vs_B2;B5_vs_B4,3,Holm,primary
+H1-M01_BASE10-sr_combined,H1,M01_BASE10,sr_combined,B5_vs_B1;B5_vs_B2;B5_vs_B4,3,Holm,exploratory
+H1-M01_BASE10-neff_ratio,H1,M01_BASE10,neff_ratio,B5_vs_B1;B5_vs_B2;B5_vs_B4,3,Holm,exploratory
+ABLlife-M01_BASE10,H2-ABL,M01_BASE10,cycles_eol,B5_vs_B2,1,Holm,exploratory
+H2-M01_BASE10-deg_rate,H2,M01_BASE10,deg_rate,B5_vs_B4,1,Holm,exploratory
+H2-M01_BASE10-soh_end,H2,M01_BASE10,soh_end,B5_vs_B4,1,Holm,exploratory
+H2cov-M01_BASE10,H2,M01_BASE10,coverage,B5_vs_B4_mcnemar,1,Holm,exploratory
+H1-M02_BASE6-shift_tons,H1,M02_BASE6,shift_tons,B5_vs_B1;B5_vs_B2;B5_vs_B3a;B5_vs_B3b;B5_vs_B4,5,Holm,primary
+H1-M02_BASE6-sr_combined,H1,M02_BASE6,sr_combined,B5_vs_B1;B5_vs_B2;B5_vs_B3a;B5_vs_B3b;B5_vs_B4,5,Holm,exploratory
+H1-M02_BASE6-neff_ratio,H1,M02_BASE6,neff_ratio,B5_vs_B1;B5_vs_B2;B5_vs_B3a;B5_vs_B3b;B5_vs_B4,5,Holm,exploratory
+ABL-M02_BASE6-shift_tons,H1-ABL,M02_BASE6,shift_tons,B5_vs_A4;B5_vs_A5,2,Holm,primary
+ABL-M02_BASE6-sr_combined,H1-ABL,M02_BASE6,sr_combined,B5_vs_A4;B5_vs_A5,2,Holm,exploratory
+ABL-M02_BASE6-neff_ratio,H1-ABL,M02_BASE6,neff_ratio,B5_vs_A4;B5_vs_A5,2,Holm,exploratory
+ABLlife-M02_BASE6,H2-ABL,M02_BASE6,cycles_eol,B5_vs_B2;B5_vs_B3a;B5_vs_A4;B5_vs_A5,4,Holm,exploratory
+H2-M02_BASE6-deg_rate,H2,M02_BASE6,deg_rate,B5_vs_B4,1,Holm,exploratory
+H2-M02_BASE6-soh_end,H2,M02_BASE6,soh_end,B5_vs_B4,1,Holm,exploratory
+H2cov-M02_BASE6,H2,M02_BASE6,coverage,B5_vs_B4_mcnemar,1,Holm,exploratory
+H1-M07_FAULT-shift_tons,H1,M07_FAULT,shift_tons,B5_vs_B2;B5_vs_B4,2,Holm,primary
+H1-M07_FAULT-sr_combined,H1,M07_FAULT,sr_combined,B5_vs_B2;B5_vs_B4,2,Holm,exploratory
+H1-M07_FAULT-neff_ratio,H1,M07_FAULT,neff_ratio,B5_vs_B2;B5_vs_B4,2,Holm,exploratory
+ABLlife-M07_FAULT,H2-ABL,M07_FAULT,cycles_eol,B5_vs_B2,1,Holm,exploratory
+H2-M07_FAULT-deg_rate,H2,M07_FAULT,deg_rate,B5_vs_B4,1,Holm,exploratory
+H2-M07_FAULT-soh_end,H2,M07_FAULT,soh_end,B5_vs_B4,1,Holm,exploratory
+H2cov-M07_FAULT,H2,M07_FAULT,coverage,B5_vs_B4_mcnemar,1,Holm,exploratory
+H1-M08_ACCEL-shift_tons,H1,M08_ACCEL,shift_tons,B5_vs_B4,1,Holm,primary
+H1-M08_ACCEL-sr_combined,H1,M08_ACCEL,sr_combined,B5_vs_B4,1,Holm,exploratory
+H1-M08_ACCEL-neff_ratio,H1,M08_ACCEL,neff_ratio,B5_vs_B4,1,Holm,exploratory
+H2-M08_ACCEL-deg_rate,H2,M08_ACCEL,deg_rate,B5_vs_B4,1,Holm,exploratory
+H2-M08_ACCEL-soh_end,H2,M08_ACCEL,soh_end,B5_vs_B4,1,Holm,exploratory
+H2cov-M08_ACCEL,H2,M08_ACCEL,coverage,B5_vs_B4_mcnemar,1,Holm,exploratory
+H2-life,H2,ALL,cycles_eol,B5_vs_B4@M01_BASE10;B5_vs_B4@M02_BASE6;B5_vs_B4@M07_FAULT;B5_vs_B4@M08_ACCEL,4,Holm,exploratory
+H3a-M01_BASE10-cantelli,H3a,M01_BASE10,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M02_BASE6-cantelli,H3a,M02_BASE6,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M05_C2-cantelli,H3a,M05_C2,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M05b_UNST-cantelli,H3a,M05b_UNST,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M06_C1-cantelli,H3a,M06_C1,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M07_FAULT-cantelli,H3a,M07_FAULT,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M08_ACCEL-cantelli,H3a,M08_ACCEL,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M09a_EPS005-cantelli,H3a,M09a_EPS005,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M09b_EPS020-cantelli,H3a,M09b_EPS020,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-M10a_SAA005-saa,H3a,M10a_SAA005,coverage,B5_saa_binom_greater,1,none (exploratory),exploratory
+H3a-M10b_SAA010-saa,H3a,M10b_SAA010,coverage,B5_saa_binom_greater,1,none (exploratory),exploratory
+H3a-M10c_SAA020-saa,H3a,M10c_SAA020,coverage,B5_saa_binom_greater,1,none (exploratory),exploratory
+H3a-PAR_w01-cantelli,H3a,PAR_w01,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-PAR_w0-cantelli,H3a,PAR_w0,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-PAR_w1-cantelli,H3a,PAR_w1,coverage,B5_binom_greater,1,none (exploratory),exploratory
+H3a-PAR_w2-cantelli,H3a,PAR_w2,coverage,B5_binom_greater,1,none (exploratory),exploratory

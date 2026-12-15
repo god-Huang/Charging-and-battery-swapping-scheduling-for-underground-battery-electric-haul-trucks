@@ -1,0 +1,45 @@
+{
+  "start_utc": "2026-11-11T01:46:51.561808+00:00",
+  "code_hash": "e225204604c927cc",
+  "versions": {
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2",
+    "pandas": "3.0.1",
+    "matplotlib": "3.11.0"
+  },
+  "n_jobs_total": 840,
+  "workers": 6,
+  "seed_scheme": "config_id*1000+rep; M02-family config_id=2 (CRN)",
+  "solver": "HiGHS via scipy.optimize.milp; time_limit=5s (30s for REV_T30); mip_rel_gap=0.01; threads=1",
+  "end_utc": "2026-11-11T04:04:57.203981+00:00",
+  "wall_sec": 8285.601439699996,
+  "n_logged": 840,
+  "n_code_hashes": 2,
+  "n_off_primary_hash": 3,
+  "off_primary_hash_runs": [
+    {
+      "config_name": "REV_B6",
+      "scheduler": "B6_d10",
+      "rep": 1,
+      "code_hash": "c2ac5985d176ffb8",
+      "start_utc": "2026-11-11T01:44:19.196919+00:00"
+    },
+    {
+      "config_name": "REV_D055",
+      "scheduler": "B5",
+      "rep": 1,
+      "code_hash": "c2ac5985d176ffb8",
+      "start_utc": "2026-11-11T01:43:08.863417+00:00"
+    },
+    {
+      "config_name": "REV_M02",
+      "scheduler": "B2",
+      "rep": 1,
+      "code_hash": "c2ac5985d176ffb8",
+      "start_utc": "2026-11-11T01:44:23.476027+00:00"
+    }
+  ],
+  "n_pending_note": "the field formerly called n_pending (837) was the outstanding-job count written at submit time, not a result count: 840 jobs were queued and the 3 rep-1 runs listed under off_primary_hash_runs had already completed a few minutes earlier under the preceding code hash. It has been replaced by n_logged."
+}

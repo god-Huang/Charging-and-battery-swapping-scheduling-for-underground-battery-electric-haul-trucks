@@ -1,0 +1,176 @@
+{
+  "name": "UG-1",
+  "nodes": [
+    {
+      "id": 0,
+      "name": "LOAD",
+      "type": "load",
+      "cap": 1
+    },
+    {
+      "id": 1,
+      "name": "JW",
+      "type": "junction",
+      "cap": -1
+    },
+    {
+      "id": 2,
+      "name": "PA",
+      "type": "passing",
+      "cap": 2
+    },
+    {
+      "id": 3,
+      "name": "JM",
+      "type": "junction",
+      "cap": -1
+    },
+    {
+      "id": 4,
+      "name": "PB",
+      "type": "passing",
+      "cap": 2
+    },
+    {
+      "id": 5,
+      "name": "JE",
+      "type": "junction",
+      "cap": -1
+    },
+    {
+      "id": 6,
+      "name": "DUMP",
+      "type": "dump",
+      "cap": 1
+    },
+    {
+      "id": 7,
+      "name": "CHG",
+      "type": "charge",
+      "cap": 3
+    },
+    {
+      "id": 8,
+      "name": "SWP",
+      "type": "swap",
+      "cap": 1
+    },
+    {
+      "id": 9,
+      "name": "PRK",
+      "type": "park",
+      "cap": 20
+    }
+  ],
+  "links": [
+    {
+      "id": "e0",
+      "u": 0,
+      "v": 1,
+      "L": 400,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 2.0,
+      "t_empty": 1.3333
+    },
+    {
+      "id": "e1",
+      "u": 1,
+      "v": 2,
+      "L": 500,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 2.5,
+      "t_empty": 1.6667
+    },
+    {
+      "id": "e2",
+      "u": 2,
+      "v": 3,
+      "L": 600,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 3.0,
+      "t_empty": 2.0
+    },
+    {
+      "id": "e3",
+      "u": 3,
+      "v": 4,
+      "L": 600,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 3.0,
+      "t_empty": 2.0
+    },
+    {
+      "id": "e4",
+      "u": 4,
+      "v": 5,
+      "L": 500,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 2.5,
+      "t_empty": 1.6667
+    },
+    {
+      "id": "e5",
+      "u": 5,
+      "v": 6,
+      "L": 400,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 2.0,
+      "t_empty": 1.3333
+    },
+    {
+      "id": "e6",
+      "u": 1,
+      "v": 7,
+      "L": 120,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 0.6,
+      "t_empty": 0.4
+    },
+    {
+      "id": "e7",
+      "u": 5,
+      "v": 8,
+      "L": 120,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 0.6,
+      "t_empty": 0.4
+    },
+    {
+      "id": "e8",
+      "u": 3,
+      "v": 9,
+      "L": 100,
+      "cap": 1,
+      "bidir": true,
+      "t_loaded": 0.5,
+      "t_empty": 0.3333
+    }
+  ],
+  "sections": {
+    "S1": [
+      "e1",
+      "e2"
+    ],
+    "S2": [
+      "e3",
+      "e4"
+    ],
+    "e6": [
+      "e6"
+    ],
+    "e7": [
+      "e7"
+    ],
+    "e8": [
+      "e8"
+    ]
+  }
+}
